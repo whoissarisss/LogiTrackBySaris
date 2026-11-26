@@ -159,9 +159,7 @@ public class MovimientoController {
     // ==========================================
 
     @GetMapping("/tipo/{tipoMovimiento}")
-    @Operation(
-            summary = "Listar movimientos por tipo",
-            description = "Filtra los movimientos según su tipo de operación."
+    @Operation(summary = "Listar movimientos por tipo", description = "Filtra los movimientos según su tipo de operación."
     )
     @ApiResponses(value = {
             @ApiResponse(
@@ -174,17 +172,9 @@ public class MovimientoController {
             )
     })
     public ResponseEntity<List<MovimientoResponse>> listarMovimientosPorTipo(
-            @Parameter(
-                    description = "Tipo de movimiento",
-                    example = "ENTRADA"
-            )
+            @Parameter(description = "Tipo de movimiento", example = "ENTRADA")
             @PathVariable("tipoMovimiento") TipoMovimiento tipoMovimiento) {
-
-        List<MovimientoResponse> movimientos =
-                movimientoService.listarMovimientosPorTipo(
-                        tipoMovimiento.name()
-                );
-
+        List<MovimientoResponse> movimientos = movimientoService.listarMovimientosPorTipo(tipoMovimiento.name());
         return ResponseEntity.ok(movimientos);
     }
 

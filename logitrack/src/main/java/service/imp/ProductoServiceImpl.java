@@ -74,9 +74,7 @@ public class ProductoServiceImpl implements ProductoService {
 
     @Override
     public List<ProductoResponse> listarProductosActivos() {
-
         List<Producto> productos = productoRepository.findByEstadoTrue();
-
         return productos.stream()
                 .map(this::convertirARespuesta)
                 .toList();
