@@ -96,6 +96,20 @@ public class BodegaServiceImpl implements BodegaService {
     }
 
     @Override
+    public List<BodegaResponse> listarBodegasPorEncargado(Integer idUsuario) {
+
+        if (!usuarioRepository.existsById(idUsuario)) {
+            throw new IllegalArgumentException("Encargado no encontrada");
+        }
+
+        List<Bodega> bodegas = bodegaRepository.findByEncargado_IdUsuario(idUsuario);
+
+        return bodegas.stream()
+                .map(this::convertirARespuesta)
+                .toList();
+    }
+
+    @Override
     @Transactional
     public BodegaResponse actualizarBodega(Integer idBodega, BodegaRequest dto) {
 

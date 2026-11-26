@@ -10,4 +10,5 @@ public interface BodegaRepository extends JpaRepository<Bodega, Integer> {
     List<Bodega> findByCiudad_IdCiudad(Integer idCiudad);
 
     List<Bodega> findByEncargado_IdUsuario(Integer idUsuario);
+
 }

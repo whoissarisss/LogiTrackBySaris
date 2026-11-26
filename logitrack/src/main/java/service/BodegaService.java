@@ -15,6 +15,8 @@ public interface BodegaService {
 
     List<BodegaResponse> listarBodegasPorCiudad(Integer idCiudad);
 
+    List<BodegaResponse> listarBodegasPorEncargado(Integer idCiudad);
+
     BodegaResponse actualizarBodega(Integer idBodega, BodegaRequest dto);
 
     void eliminarBodega(Integer idBodega);

@@ -2,6 +2,7 @@ package controller;
 
 import dto.request.BodegaRequest;
 import dto.response.BodegaResponse;
+import dto.response.UsuarioResponse;
 import io.swagger.v3.oas.annotations.security.SecurityRequirement;
 import service.BodegaService;
 import jakarta.validation.Valid;
@@ -88,7 +89,24 @@ public class BodegaController {
         return ResponseEntity.ok(bodegas);
     }
 
-    @PutMapping("/{idBodega}")
+
+    @GetMapping("/usuario/{idUsuario}")
+    @Operation(
+            summary = "Listar bodegas por encargado",
+            description = "Obtiene las bodegas asociadas a un encargado especifico."
+    )
+    @ApiResponse(responseCode = "200", description = "Bodegas de encargado obtenidas exitosamente")
+    public ResponseEntity<List<BodegaResponse>> listarBodegasPorEncargado(
+            @Parameter(description = "Identificador del encargado", example = "1")
+            @PathVariable Integer idUsuario) {
+
+        List<BodegaResponse> bodegas =
+                bodegaService.listarBodegasPorEncargado(idUsuario);
+
+        return ResponseEntity.ok(bodegas);
+    }
+
+@PutMapping("/{idBodega}")
     @Operation(
             summary = "Actualizar una bodega",
             description = "Actualiza la información de una bodega existente."
