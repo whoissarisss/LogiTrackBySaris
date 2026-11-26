@@ -386,6 +386,36 @@ El proyecto utiliza Git para el seguimiento de cambios y GitHub como plataforma 
 
 ---
 
+
+## EXAMEN 
+
+GET/API/BODEGAS/USUARIO
+<img width="1876" height="687" alt="image" src="https://github.com/user-attachments/assets/9daef8ab-d791-4384-af20-53dd8d0e3287" />
+
+<img width="1816" height="797" alt="image" src="https://github.com/user-attachments/assets/dcf8cbc0-0db8-45b8-9bc9-345730203503" />
+
+GET/API/PRODUCTOS/MARCA
+
+<img width="1882" height="746" alt="image" src="https://github.com/user-attachments/assets/163db523-6bbb-4517-81f6-221f7d4fcfa7" />
+
+<img width="1806" height="696" alt="image" src="https://github.com/user-attachments/assets/d0b16223-bae3-4a1f-a821-7a73662655b7" />
+
+GET/API/PRODUCTOS/ACTIVOS
+
+<img width="1852" height="792" alt="image" src="https://github.com/user-attachments/assets/7eac3c3c-7ff5-4339-8060-91c992f84835" />
+
+<img width="1867" height="801" alt="image" src="https://github.com/user-attachments/assets/46708d6e-9301-4554-a260-845d0d66484b" />
+
+GET/API/PRODUCTOS/CATEGORIA
+
+<img width="1910" height="671" alt="image" src="https://github.com/user-attachments/assets/4fd44bcb-9f2a-40de-be61-cedfaff911e9" />
+
+<img width="1852" height="843" alt="image" src="https://github.com/user-attachments/assets/dfdeb52c-3adc-4270-88fb-83b32a7e629d" />
+
+
+
+
+
 ## AUTORA
 
 **Desarrollado por:** Sara Sofia Ramirez Pedraza
