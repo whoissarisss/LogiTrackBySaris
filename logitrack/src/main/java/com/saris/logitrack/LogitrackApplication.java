@@ -3,7 +3,11 @@ package com.saris.logitrack;
 import org.springframework.boot.SpringApplication;
 import org.springframework.boot.autoconfigure.SpringBootApplication;
 import org.springframework.boot.persistence.autoconfigure.EntityScan;
+import org.springframework.context.annotation.Bean;
+import org.springframework.context.annotation.Configuration;
 import org.springframework.data.jpa.repository.config.EnableJpaRepositories;
+import org.springframework.web.servlet.config.annotation.CorsRegistry;
+import org.springframework.web.servlet.config.annotation.WebMvcConfigurer;
 
 @SpringBootApplication(
 		scanBasePackages = {
@@ -26,4 +30,3 @@ public class LogitrackApplication {
 		SpringApplication.run(LogitrackApplication.class, args);
 	}
 }
-
